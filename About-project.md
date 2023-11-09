@@ -3,6 +3,7 @@
 * Nuget package MudBlazor
 * PostgresSQL
 * RabbitMQ
+* ORM - EntityFramework
 
 В дальнейшем адаптировать веб приложение под мобильное кросс-платформенное приложение используя:
 * .Net MAUI
