@@ -14,5 +14,15 @@
 
 * Создали задачу подготовить БД в https://dbdiagram.io на основе диаграммы и ТЗ
 
+## Meeting 13.11.23
+* Подготовили варианты БД
+* Выбрали вариант БД для MVP
+* Договорились на следующем митапе доделать вариант с максимальной архитектурой
+* Варианты БД по ссылкам:
+ * https://dbdiagram.io/d/danceJournal-655119097d8bbd646505ff12
+ * https://dbdiagram.io/d/DanceJournal-6550df317d8bbd646503db5c
+ * https://dbdiagram.io/d/Dance-Journal-655234d37d8bbd646515508a
+ * https://dbdiagram.io/d/6550df907d8bbd646503df5c
+
 
 
