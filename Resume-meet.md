@@ -24,5 +24,8 @@
  * https://dbdiagram.io/d/Dance-Journal-655234d37d8bbd646515508a
  * https://dbdiagram.io/d/6550df907d8bbd646503df5c
 
+## Meeting 16.11.23
+* Подготовили карту пользовательских историй для мак арх.
+
 
 
